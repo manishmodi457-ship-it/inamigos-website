@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | InAmigos Foundation</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; display: flex; flex-direction: column; min-height: 100vh; }
+        .page-header-bg { background: linear-gradient(rgba(30, 41, 59, 0.9), rgba(30, 41, 59, 0.95)), url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=2000') no-repeat center center/cover; }
+    </style>
+    <script>tailwind.config = { theme: { extend: { colors: { primary: '#16a34a', secondary: '#f59e0b', dark: '#1e293b' } } } }</script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 left-0 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html" class="w-16 h-16 md:w-20 md:h-20 overflow-hidden flex items-center justify-center mix-blend-multiply">
+                        <img src="https://cdn.corenexis.com/files/c/9422535720.png" alt="InAmigos Logo" class="w-full h-full object-cover scale-[1.15]">
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-600 hover:text-primary font-medium transition duration-200">Home</a>
+                    <a href="about.html" class="text-primary font-bold transition duration-200 border-b-2 border-primary">About Us</a>
+                    <a href="projects.html" class="text-gray-600 hover:text-primary font-medium transition duration-200">Our Projects</a>
+                    <a href="join.html" class="bg-primary hover:bg-green-700 text-white px-6 py-2.5 rounded-full font-semibold shadow-md transition duration-300">Join Us</a>
+                </div>
+                <div class="md:hidden flex items-center"><button id="mobile-menu-button" class="text-gray-600 focus:outline-none"><i class="fas fa-bars text-2xl"></i></button></div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="index.html" class="block px-3 py-2 rounded-md font-medium text-gray-700">Home</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md font-bold text-primary bg-green-50">About Us</a>
+                <a href="projects.html" class="block px-3 py-2 rounded-md font-medium text-gray-700">Our Projects</a>
+                <a href="join.html" class="block text-center mt-4 bg-primary text-white px-5 py-3 rounded-lg font-bold">Join Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="page-header-bg pt-40 pb-20 text-center text-white border-b-4 border-primary mt-10 md:mt-0 relative z-10">
+        <div class="absolute inset-0 bg-black opacity-60 z-[-1]"></div>
+        <h1 class="text-4xl md:text-5xl lg:text-6xl font-extrabold mb-4 drop-shadow-lg">The Heartbeat of InAmigos</h1>
+        <p class="text-lg md:text-xl text-gray-200 max-w-3xl mx-auto px-4 font-light">Born from a simple thought during humanity's darkest hours: <span class="text-secondary font-semibold italic">"If not us, then who?"</span></p>
+    </div>
+
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-3">Our Genesis</h2>
+                <h3 class="text-3xl md:text-4xl font-extrabold text-dark mb-6">A Spark in the Darkest Times</h3>
+                <div class="w-24 h-1 bg-secondary mx-auto mt-2 rounded-full"></div>
+            </div>
+
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center mb-20">
+                <div class="mb-10 lg:mb-0 relative">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1000" alt="Helping hands" class="rounded-2xl shadow-2xl object-cover h-[400px] w-full">
+                    <div class="absolute -bottom-8 -left-8 bg-white p-6 rounded-2xl shadow-xl border-t-4 border-secondary hidden md:block max-w-xs z-20">
+                        <p class="text-gray-800 font-bold text-xl">September 23, 2020</p>
+                        <p class="text-gray-500 text-sm">The day our mission officially took flight.</p>
+                    </div>
+                </div>
+                <div>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        The year 2020 brought the world to a standstill. Fear and isolation were everywhere. But in Bilaspur, Chhattisgarh, our founder, <strong>Mr. Govind Shukla</strong>, noticed a different kind of pandemic—hunger, hopelessness, and vulnerable children forced onto the streets. 
+                    </p>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        InAmigos didn't start as a massive NGO with huge funding. It started as a small group of friends ('Amigos') who simply could not eat their meals in peace knowing someone outside was starving. We pooled our pocket money, packed basic rations, and stepped out.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed font-medium italic border-l-4 border-primary pl-4">
+                        "We don't do 'charity', because charity implies superiority. We do 'Seva' (Service), because we see an equal in every child we teach and a soul in every animal we feed."
+                    </p>
+                </div>
+            </div>
+
+            <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+                <div class="order-2 lg:order-1">
+                    <h3 class="text-3xl font-extrabold text-dark mb-6">The Mountains We Climbed</h3>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        The journey of doing good is rarely easy. When we began, our biggest challenge was <strong>trust and funding</strong>. We had empty pockets but full hearts. People hesitated to trust a young group of volunteers. 
+                    </p>
+                    <p class="text-gray-600 text-lg mb-6 leading-relaxed">
+                        Logistics was another nightmare. Reaching the most marginalized tribal areas meant traveling through unpaved roads and harsh weather. Furthermore, convincing parents to send their dropout girls back to school meant fighting deeply rooted societal stigmas. 
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed">
+                        But every time we thought of giving up, a child's smile or a rescued animal's wagging tail gave us the strength to push forward. Today, our volunteer base has grown to 200+ dedicated individuals reaching across 28 states of India.
+                    </p>
+                </div>
+                <div class="order-1 lg:order-2 mb-10 lg:mb-0 relative">
+                    <div class="bg-gray-50 rounded-2xl shadow-inner w-full h-[350px] flex items-center justify-center p-8 overflow-hidden border border-gray-200">
+                        <img src="https://cdn.corenexis.com/files/c/9422535720.png" alt="InAmigos Logo" class="w-full h-full object-contain object-center scale-[1.1]">
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-[6px] border-primary mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 md:w-20 md:h-20 overflow-hidden flex items-center justify-center bg-white rounded-xl shadow-lg border-2 border-gray-100">
+                            <img src="https://cdn.corenexis.com/files/c/9422535720.png" alt="InAmigos Logo" class="w-full h-full object-cover scale-[1.15]">
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">A non-profit organization committed to creating lasting social impact in education, environment, women empowerment, and animal welfare.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-gray-100">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-primary"></i> About Us</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-primary transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-primary"></i> Our Projects</a></li>
+                        <li><a href="join.html" class="text-gray-400 hover:text-primary transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-primary"></i> Donate & Join Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-gray-100">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-primary mt-1 mr-3 w-5 text-center"></i>
+                            <span class="text-gray-400 text-sm">Ward No. 5, Gram Post Sipat Ujwal Nagar, Bilaspur, Chhattisgarh – 495555</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-primary mr-3 w-5 text-center"></i>
+                            <span class="text-gray-400 text-sm">626 730 9902</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-primary mr-3 w-5 text-center"></i>
+                            <a href="mailto:inamigosfoundation@gmail.com" class="text-gray-400 text-sm hover:text-white">inamigosfoundation@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm text-center md:text-left mb-4 md:mb-0">&copy; 2024 InAmigos Foundation. All rights reserved.</p>
+                <p class="text-gray-500 text-sm font-medium">Designed for Awareness Internship Project</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('mobile-menu-button').addEventListener('click', () => { document.getElementById('mobile-menu').classList.toggle('hidden'); });
+        window.addEventListener('scroll', () => { const navbar = document.getElementById('navbar'); if (window.scrollY > 20) { navbar.classList.add('shadow-lg'); } else { navbar.classList.remove('shadow-lg'); } });
+    </script>
+</body>
+</html>

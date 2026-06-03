@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>InAmigos Foundation | Empowering Change</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+        body { font-family: 'Inter', sans-serif; display: flex; flex-direction: column; min-height: 100vh; }
+        .hero-bg { background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.85)), url('https://images.unsplash.com/photo-1593113514214-43666504a37d?q=80&w=2000') no-repeat center center/cover; }
+        .project-card { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .project-card:hover { transform: translateY(-5px); box-shadow: 0 15px 25px -5px rgba(0, 0, 0, 0.1); }
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #f1f1f1; }
+        ::-webkit-scrollbar-thumb { background: #16a34a; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #15803d; }
+    </style>
+    <script>
+        tailwind.config = { theme: { extend: { colors: { primary: '#16a34a', secondary: '#f59e0b', dark: '#1e293b' } } } }
+    </script>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <!-- Navbar -->
+    <nav class="bg-white shadow-md fixed w-full z-50 top-0 left-0 transition-all duration-300" id="navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center cursor-pointer">
+                    <a href="index.html" class="w-16 h-16 md:w-20 md:h-20 overflow-hidden flex items-center justify-center mix-blend-multiply">
+                        <img src="https://cdn.corenexis.com/files/c/9422535720.png" alt="InAmigos Logo" class="w-full h-full object-cover scale-[1.15]">
+                    </a>
+                </div>
+                
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-primary font-bold transition duration-200 border-b-2 border-primary">Home</a>
+                    <a href="about.html" class="text-gray-600 hover:text-primary font-medium transition duration-200">About Us</a>
+                    <a href="projects.html" class="text-gray-600 hover:text-primary font-medium transition duration-200">Our Projects</a>
+                    <a href="join.html" class="bg-primary hover:bg-green-700 text-white px-6 py-2.5 rounded-full font-semibold shadow-md transition duration-300 transform hover:scale-105 flex items-center">
+                        <i class="fas fa-heart mr-2 text-sm"></i> Join Us
+                    </a>
+                </div>
+
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-button" class="text-gray-600 hover:text-primary focus:outline-none"><i class="fas fa-bars text-2xl"></i></button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 shadow-lg absolute w-full">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="index.html" class="block px-3 py-2 rounded-md font-bold text-primary bg-green-50">Home</a>
+                <a href="about.html" class="block px-3 py-2 rounded-md font-medium text-gray-700 hover:text-primary">About Us</a>
+                <a href="projects.html" class="block px-3 py-2 rounded-md font-medium text-gray-700 hover:text-primary">Our Projects</a>
+                <a href="join.html" class="block text-center mt-4 bg-primary text-white px-5 py-3 rounded-lg font-bold">Join Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="relative hero-bg h-[95vh] flex items-center justify-center mt-10 md:mt-0">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="relative z-10 text-center px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto mt-16">
+            <span class="inline-block py-1.5 px-5 rounded-full bg-white/10 text-green-300 text-xs sm:text-sm font-bold tracking-wider mb-6 border border-white/20 backdrop-blur-sm">
+                <i class="fas fa-hands-helping mr-2"></i> WE ARE INAMIGOS FOUNDATION
+            </span>
+            <h1 class="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight mb-6 drop-shadow-2xl">
+                Hope is an Action, <br><span class="text-secondary">Not Just a Word.</span>
+            </h1>
+            <p class="mt-4 text-lg sm:text-xl text-gray-200 mb-10 max-w-2xl mx-auto font-light drop-shadow-md">
+                Every night, millions sleep hungry. Millions of children dream of holding a pencil instead of working. We refuse to just watch. Ek choti si madad kisi ki poori duniya badal sakti hai.
+            </p>
+            <div class="flex flex-col sm:flex-row justify-center gap-4">
+                <a href="join.html" class="bg-primary hover:bg-green-600 text-white font-bold py-4 px-10 rounded-full shadow-[0_0_20px_rgba(22,163,74,0.4)] transition duration-300 transform hover:-translate-y-1">
+                    Donate & Save a Life
+                </a>
+                <a href="projects.html" class="bg-transparent hover:bg-white/10 text-white font-bold py-4 px-10 rounded-full transition duration-300 border-2 border-white backdrop-blur-sm">
+                    Discover Our Work
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Credentials -->
+    <section class="bg-white py-4 border-b border-gray-200 relative z-20 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="flex flex-wrap justify-center items-center gap-6 md:gap-12 text-xs md:text-sm font-bold text-gray-500 uppercase tracking-wider text-center">
+                <div class="flex items-center"><i class="fas fa-shield-alt text-primary mr-2 text-lg"></i> Section 8 Reg.</div>
+                <div class="flex items-center"><i class="fas fa-file-invoice-dollar text-primary mr-2 text-lg"></i> 80G & 12A Certified</div>
+                <div class="flex items-center"><i class="fas fa-landmark text-primary mr-2 text-lg"></i> NITI Aayog Reg.</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="lg:grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative mb-10 lg:mb-0">
+                    <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?q=80&w=1000" alt="Helping hands" class="rounded-2xl shadow-2xl object-cover h-[500px] w-full">
+                    <div class="absolute -bottom-8 -right-8 bg-white p-6 rounded-2xl shadow-xl border-t-4 border-primary hidden md:block max-w-xs">
+                        <i class="fas fa-quote-left text-3xl text-gray-200 mb-2"></i>
+                        <p class="text-gray-600 font-medium italic">"The simplest acts of kindness are by far more powerful than a thousand heads bowing in prayer."</p>
+                    </div>
+                </div>
+                <div>
+                    <h2 class="text-primary font-bold tracking-widest uppercase text-sm mb-3">The Reality We Face</h2>
+                    <h3 class="text-4xl font-extrabold text-dark mb-6 leading-tight">Behind the statistics are real, beating hearts.</h3>
+                    <p class="text-gray-600 text-lg mb-5 leading-relaxed">
+                        While we live our comfortable lives, a child on the street is searching for their next meal in a garbage bin. An abandoned animal is shivering in the cold. A brilliant young girl is forced to drop out of school because of poverty.
+                    </p>
+                    <p class="text-gray-600 text-lg mb-8 leading-relaxed">
+                        At InAmigos Foundation, we don't look away. We step in. Born in Bilaspur and operating across India, we are an army of empathetic volunteers dedicated to transforming pain into promise. We provide food, education, women's empowerment, and animal care. 
+                    </p>
+                    <a href="about.html" class="inline-flex items-center font-bold text-dark hover:text-primary transition group border-b-2 border-dark pb-1 hover:border-primary">
+                        Read Our Full Story <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-2 transition"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Story Section (Redesigned as an isolated, compact card separated from footer) -->
+    <section class="py-16 bg-gray-50 border-b border-gray-200">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            <!-- Compact Dark Card Container -->
+            <div class="bg-dark text-white rounded-3xl p-6 md:p-8 lg:p-10 shadow-2xl">
+                <div class="grid lg:grid-cols-12 gap-6 md:gap-8 items-center">
+                    
+                    <!-- Left: Story Text -->
+                    <div class="lg:col-span-7 bg-white/5 p-5 md:p-6 rounded-2xl border border-white/10 backdrop-blur-sm">
+                        <div class="flex items-center gap-3 mb-4">
+                            <span class="w-8 h-1 bg-secondary rounded-full"></span>
+                            <h3 class="text-secondary font-bold uppercase tracking-widest text-xs">A Story of Change</h3>
+                        </div>
+                        <h4 class="text-2xl font-extrabold mb-3 leading-tight">From rag-picking to reading books.</h4>
+                        <p class="text-gray-300 text-sm md:text-base mb-5 leading-relaxed italic">
+                            "10-year-old Neha used to spend her days sorting through garbage to help her family. Through Project Bachpanshala, our volunteers identified her, counseled her parents, and provided her with a basic education kit. Today, she is enrolled in a local school and dreams of becoming a teacher."
+                        </p>
+                        <div class="flex items-center gap-3">
+                            <div class="w-8 h-8 md:w-10 md:h-10 bg-primary rounded-full flex items-center justify-center"><i class="fas fa-heart text-xs md:text-sm"></i></div>
+                            <p class="font-semibold text-gray-200 text-sm">You make this possible.</p>
+                        </div>
+                    </div>
+
+                    <!-- Right: Compact Stats -->
+                    <div class="lg:col-span-5 grid grid-cols-2 gap-3 md:gap-4">
+                        <div class="text-center p-4 bg-gray-800 rounded-xl border border-gray-700 hover:bg-gray-700 transition">
+                            <div class="text-2xl font-extrabold text-primary mb-1">50K+</div>
+                            <div class="text-[10px] md:text-xs font-medium text-gray-400 uppercase tracking-wide">Lives Touched</div>
+                        </div>
+                        <div class="text-center p-4 bg-gray-800 rounded-xl border border-gray-700 hover:bg-gray-700 transition">
+                            <div class="text-2xl font-extrabold text-primary mb-1">200+</div>
+                            <div class="text-[10px] md:text-xs font-medium text-gray-400 uppercase tracking-wide">Volunteers</div>
+                        </div>
+                        <div class="text-center p-4 bg-gray-800 rounded-xl border border-gray-700 hover:bg-gray-700 transition">
+                            <div class="text-2xl font-extrabold text-primary mb-1">28</div>
+                            <div class="text-[10px] md:text-xs font-medium text-gray-400 uppercase tracking-wide">States</div>
+                        </div>
+                        <div class="text-center p-4 bg-gray-800 rounded-xl border border-gray-700 hover:bg-gray-700 transition">
+                            <div class="text-2xl font-extrabold text-primary mb-1">5+</div>
+                            <div class="text-[10px] md:text-xs font-medium text-gray-400 uppercase tracking-wide">Years Active</div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white pt-16 pb-8 border-t-[6px] border-primary mt-auto">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <div class="w-16 h-16 md:w-20 md:h-20 overflow-hidden flex items-center justify-center bg-white rounded-xl shadow-lg border-2 border-gray-100">
+                            <img src="https://cdn.corenexis.com/files/c/9422535720.png" alt="InAmigos Logo" class="w-full h-full object-cover scale-[1.15]">
+                        </div>
+                    </div>
+                    <p class="text-gray-400 text-sm mb-6 leading-relaxed">A non-profit organization committed to creating lasting social impact in education, environment, women empowerment, and animal welfare.</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-gray-100">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="about.html" class="text-gray-400 hover:text-primary transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-primary"></i> About Us</a></li>
+                        <li><a href="projects.html" class="text-gray-400 hover:text-primary transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-primary"></i> Our Projects</a></li>
+                        <li><a href="join.html" class="text-gray-400 hover:text-primary transition flex items-center"><i class="fas fa-chevron-right text-xs mr-2 text-primary"></i> Donate & Join Us</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold mb-6 text-gray-100">Contact Us</h4>
+                    <ul class="space-y-4">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt text-primary mt-1 mr-3 w-5 text-center"></i>
+                            <span class="text-gray-400 text-sm">Ward No. 5, Gram Post Sipat Ujwal Nagar, Bilaspur, Chhattisgarh – 495555</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt text-primary mr-3 w-5 text-center"></i>
+                            <span class="text-gray-400 text-sm">626 730 9902</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope text-primary mr-3 w-5 text-center"></i>
+                            <a href="mailto:inamigosfoundation@gmail.com" class="text-gray-400 text-sm hover:text-white">inamigosfoundation@gmail.com</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-500 text-sm text-center md:text-left mb-4 md:mb-0">&copy; 2024 InAmigos Foundation. All rights reserved.</p>
+                <p class="text-gray-500 text-sm font-medium">Designed for Awareness Internship Project</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const btn = document.getElementById('mobile-menu-button');
+        const menu = document.getElementById('mobile-menu');
+        btn.addEventListener('click', () => { menu.classList.toggle('hidden'); });
+        window.addEventListener('scroll', () => {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 20) { navbar.classList.add('shadow-lg', 'py-1'); navbar.classList.remove('shadow-md'); } 
+            else { navbar.classList.add('shadow-md'); navbar.classList.remove('shadow-lg', 'py-1'); }
+        });
+    </script>
+</body>
+</html>
